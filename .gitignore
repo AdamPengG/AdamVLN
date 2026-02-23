@@ -1,0 +1,35 @@
+# Local env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/tasks.json
+
+# Local outputs / artifacts
+logs/
+artifacts/
+proof/
+forGPT/
+*.zip
+
+# Large local assets / checkpoints
+checkpoints/
+weights/
+data/
+
+# Common secret/token patterns
+*token*
+*secret*
+*credential*
+*.pem
+*.key
